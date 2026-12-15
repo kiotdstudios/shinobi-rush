@@ -1,6 +1,7 @@
 # Chief report index (newest first)
 
 One line per chief report. The rule that requires them is in [orders/Kiro/README.md](../README.md) ("Chief report after every task").
+- 2026-12-15 - [365-animation goal: repo baseline and gap analysis](2026-12-15-chief-365-animation-baseline.md): REVIEW, docs only; 39 character clips (312 direction strips, 2,647 frames) exist today, about 70-80 with effects (estimate); gap ~290+; open: what counts as one animation, what "beat studio" is, build-size budget, flaky nightly regression.
 
 - 2026-10-21 - [Lab zoom half steps 1.5x 2.5x 3.5x live (PR #57)](2026-10-21-chief-lab-zoom-half-steps.md): the owner's request, DONE and verified live at 9d5b5a0 (Z and the wheel walk 1, 1.5, 2, 2.5, 3, 3.5, 4 at wide and close); half steps are not pixel-exact; the mouse wheel zooms during normal play too (unchanged).
 - 2026-10-21 - [Combat camera impact (hit kick) live (PR #50)](2026-10-21-chief-combat-camera-impact.md): DONE and verified live at 7d8ba83 (light 2.5 px, heavy 5.0 px, back to exactly zero; off and reduced work); the independent review caught a real edge defect on a moving camera, fixed before merge; the call is not wired yet, Aki must add five lines (contract handed over); your decisions needed on who wires it and on the two open order PRs #39 and #40.
